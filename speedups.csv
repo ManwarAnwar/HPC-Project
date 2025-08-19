@@ -1,0 +1,4 @@
+group,baseline,compare,speedup
+cache,row,col,1.344164263357502
+elementwise,naive,numpy,37.43552039383514
+matmul,naive,numpy,6017.865194934785
